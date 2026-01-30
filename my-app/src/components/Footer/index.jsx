@@ -1,82 +1,33 @@
+import "./footer.css"
+
 export default function Footer() {
     return (<>
-        <div className="my-5">
-            <footer className="bg-light text-center text-white">
-                {/* Grid container */}
-                <div className="container p-4 pb-0">
-                    {/* Section: Social media */}
-                    <section className="mb-4">
-                        {/* Facebook */}
-                        <a
-                            className="btn btn-primary btn-floating m-1 rounded-circle"
-                            style={{ backgroundColor: "#3b5998" }}
-                            href="#!"
-                            role="button"
-                        >
-                            <i className="bi bi-facebook"></i>
-                        </a>
-                        {/* Twitter */}
-                        <a
-                            className="btn btn-primary btn-floating m-1 rounded-circle"
-                            style={{ backgroundColor: "#55acee" }}
-                            href="#!"
-                            role="button"
-                        >
-                            <i className="bi bi-twitter-x"></i>
-                        </a>
-                        {/* Google */}
-                        <a
-                            className="btn btn-primary btn-floating m-1 rounded-circle"
-                            style={{ backgroundColor: "#dd4b39" }}
-                            href="#!"
-                            role="button"
-                        >
-                            <i className="bi bi-google"></i>
-                        </a>
-                        {/* Instagram */}
-                        <a
-                            className="btn btn-primary btn-floating m-1 rounded-circle"
-                            style={{ backgroundColor: "#ac2bac" }}
-                            href="#!"
-                            role="button"
-                        >
-                            <i className="bi bi-instagram"></i>
-                        </a>
-                        {/* Linkedin */}
-                        <a
-                            className="btn btn-primary btn-floating m-1 rounded-circle"
-                            style={{ backgroundColor: "#0082ca" }}
-                            href="#!"
-                            role="button"
-                        >
-                            <i className="bi bi-linkedin"></i>
-                        </a>
-                        {/* Github */}
-                        <a
-                            className="btn btn-primary btn-floating m-1 rounded-circle"
-                            style={{ backgroundColor: "#333333" }}
-                            href="#!"
-                            role="button"
-                        >
-                            <i className="bi bi-github"></i>
-                        </a>
-                    </section>
-                    {/* Section: Social media */}
+        <footer className="footer">
+            <div className="container">
+                <div className="row align-items-center">
+                    <div className="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p className="mb-0">© 2024 Your Company Name. All rights reserved.</p>
+                    </div>
+                    <div className="col-md-6 text-center text-md-end">
+                        <div className="social-icons">
+                            <a href="#" aria-label="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" aria-label="X">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
                 </div>
-                {/* Grid container */}
-                {/* Copyright */}
-                <div
-                    className="text-center p-3"
-                    style={{ backgroundColor: "rgba(0, 0, 0, 0.2)" }}
-                >
-                    © 2020 Copyright:
-                    <a className="text-white" href="https://mdbootstrap.com/">
-                        MDBootstrap.com
-                    </a>
-                </div>
-                {/* Copyright */}
-            </footer>
-        </div>
+            </div>
+        </footer>
+
 
     </>)
 }

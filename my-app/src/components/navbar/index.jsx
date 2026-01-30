@@ -1,8 +1,10 @@
+import Link from "next/link";
+
 export default function Navbar() {
     return (<>
             {/* Image and text */}
             <nav className="navbar navbar-light bg-light">
-                <a className="navbar-brand" href="#">
+                <Link className="navbar-brand" href="/">
                     <img
                         src="/imagens/icon.png"
                         width={30}
@@ -11,7 +13,7 @@ export default function Navbar() {
                         alt=""
                     />
                     Bootstrap
-                </a>
+                </Link>
             </nav>
         </>)
 }

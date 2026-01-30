@@ -1,5 +1,6 @@
 import Image from "next/image";
 import styles from "./page.module.css";
+import Link from "next/link";
 
 export default async function Home() {
 
@@ -24,9 +25,9 @@ export default async function Home() {
               />
               <div className="card-body bg-dark text-white">
                 <h5 className="card-title fw-bold">{produto.title}</h5>
-                <a href="#" className="btn btn-light px-3 rounded-pill">
+                <Link href={`/produtos/${produto.id}`} className="btn btn-light px-3 rounded-pill">
                   Buy Now
-                </a>
+                </Link>
                 <p className="mt-3">{produto.price}</p>
               </div>
             </div>
