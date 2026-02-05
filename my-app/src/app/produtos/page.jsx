@@ -19,7 +19,7 @@ export default function Home() {
   useEffect(() => {
     async function fetchData() {
       try {
-        const res = await fetch("https://dummyjson.com/products");
+        const res = await fetch("https://dummyjson.com/products?limit=194");
         const data = await res.json();
         if (data?.products) {
           setAllProducts(data.products);
