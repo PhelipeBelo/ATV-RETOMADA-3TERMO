@@ -6,15 +6,15 @@
 
 /* Ganti warna background navbar */
 .navbar {
-  background-color: #4e73df !important; /* biru lembut */
+  background-color: #2185D5 !important; /* biru lembut */
 }
 
 /* Ganti warna teks link navbar */
 .navbar .nav-link,
 .navbar-brand {
-  color: #ffffff !important;
+  color: #F3F3F3 !important;
 }
 
 .navbar .nav-link:hover {
-  color: #d1d3e2 !important;
+  color: #303841 !important;
 }

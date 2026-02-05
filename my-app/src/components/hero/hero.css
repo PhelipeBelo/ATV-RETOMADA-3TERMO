@@ -7,3 +7,24 @@
     background-attachment: fixed;
     position: relative;
   }
+
+
+.botaoFundo{
+    background-color: #2185D5 !important;
+  }
+
+.btum{
+    color: #303841 !important;
+}
+
+.btum:hover{
+  color: #F3F3F3 !important;
+}
+
+.sobretexto{
+    color: #3A4750 !important;
+}
+
+.herodetalhe{
+    color: #303841!important;
+}

@@ -1,15 +1,19 @@
 .footer {
-    background-color: #f8f9fa;
+    background-color: #2185D5;
     padding: 20px 0;
 }
 
 .social-icons a {
-    color: #6c757d;
+    color: #F3F3F3;
     font-size: 1.5rem;
     margin: 0 10px;
     transition: color 0.3s ease;
 }
 
 .social-icons a:hover {
-    color: #007bff;
+    color: #303841;
+}
+
+.textFooter{
+    color: #F3F3F3 !important;
 }

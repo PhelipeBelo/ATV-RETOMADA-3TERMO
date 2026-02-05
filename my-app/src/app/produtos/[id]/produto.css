@@ -1,0 +1,86 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css");
+
+.text-purple {
+    color: #2185D5;
+}
+
+.btn-voltar {
+    background: none;
+    border: none;
+    color: #2185D5;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    color: #2185D5;
+    transform: translateX(-5px);
+}
+
+.main-image-container {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-product-img {
+    max-height: 450px;
+    object-fit: contain;
+    mix-blend-mode: multiply; 
+}
+
+.thumb-small {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.detail-price {
+    font-size: 42px;
+    font-weight: 900;
+    color: #27ae60;
+}
+
+.bg-success-soft {
+    background-color: #e8f8f0;
+    color: #27ae60;
+    padding: 8px 15px;
+}
+
+.btn-buy-detail {
+    background-color: #2185D5;
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn-buy-detail:hover {
+    background-color: #2185D5;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(142, 68, 173, 0.3);
+}
+
+.btn-wishlist-detail {
+    background-color: transparent;
+    color: #666;
+    border: 2px solid #eee;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-wishlist-detail:hover {
+    background: #f8f9fa;
+    border-color: #ddd;
+}

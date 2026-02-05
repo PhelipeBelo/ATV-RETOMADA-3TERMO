@@ -6,7 +6,7 @@ export default function Navbar() {
         <nav className="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
             <div className="container">
                 <a className="navbar-brand logo" href="/">
-                    <i class="bi bi-cart"></i>
+                    <i className="bi bi-cart"></i>
                     Mercado Digital
                 </a>
                 <button

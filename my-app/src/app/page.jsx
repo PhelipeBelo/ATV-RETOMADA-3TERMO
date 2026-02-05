@@ -5,11 +5,7 @@ import Hero from "@/components/hero";
 import Sobre from "@/components/sobre";
 import Contato from "@/components/contato";
 
-export default async function Home() {
-
-  const data = await (await fetch("https://dummyjson.com/products")).json()
-  const produtos = data.products
-  console.log(produtos)
+export default function Home() {
 
   return (
     <>

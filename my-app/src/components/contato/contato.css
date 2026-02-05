@@ -1,0 +1,8 @@
+.bntMeu{
+    background-color: #2185D5;
+    color: aliceblue !important;
+}
+
+.bntMeu:hover{
+    background-color: #303841;
+}

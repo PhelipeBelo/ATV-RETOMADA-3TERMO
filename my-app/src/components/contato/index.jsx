@@ -2,15 +2,14 @@ import "./contato.css"
 
 export default function Contato() {
     return (<>
-        <section id="contact" className="py-5">
+        <section id="contato" className="py-5">
             <div className="container px-4 px-lg-5">
                 <div className="row gx-4 gx-lg-5 justify-content-center">
                     <div className="col-lg-8 col-xl-6 text-center">
-                        <h2 className="mt-0">Let's Get In Touch!</h2>
+                        <h2 className="mt-0">Fale com a gente!</h2>
                         <hr className="divider" />
                         <p className="text-muted mb-5">
-                            Ready to start your next project with us? Send us a message and we
-                            will get back to you as soon as possible!
+                            Esta com algum problema? Envie-nos uma mensagem e responderemos o mais rápido possível!
                         </p>
                     </div>
                 </div>
@@ -25,7 +24,7 @@ export default function Contato() {
                                     placeholder="Enter your name..."
                                     required=""
                                 />
-                                <label htmlFor="name">Full name</label>
+                                <label htmlFor="name">Nome completo</label>
                             </div>
                             <div className="form-floating mb-3">
                                 <input
@@ -35,7 +34,7 @@ export default function Contato() {
                                     placeholder="name@example.com"
                                     required=""
                                 />
-                                <label htmlFor="email">Email address</label>
+                                <label htmlFor="email">Email</label>
                             </div>
                             <div className="form-floating mb-3">
                                 <textarea
@@ -47,11 +46,11 @@ export default function Contato() {
                                     required=""
                                     defaultValue={""}
                                 />
-                                <label htmlFor="message">Message</label>
+                                <label htmlFor="message">Descreva seu problema</label>
                             </div>
                             <div className="d-grid">
-                                <button className="btn btn-primary btn-xl" type="submit">
-                                    Submit
+                                <button className="btn bntMeu btn-xl" type="submit">
+                                    Enviar
                                 </button>
                             </div>
                         </form>
